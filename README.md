@@ -1,4 +1,4 @@
-# canary-kwch
+# Wangchaohong Ke (canary-kwch)
 
 Formalized explicit bounds, inverse-path certificates, and reproducible Fourier benchmarks for the Collatz problem in Lean 4.
 
