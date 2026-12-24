@@ -1,17 +1,24 @@
-# Wangchaohong Ke (canary-kwch)
+# Wangchaohong Ke (`canary-kwch`)
 
-Formalized explicit bounds, inverse-path certificates, and reproducible Fourier benchmarks for the Collatz problem in Lean 4.
+Undergraduate researcher in Chemistry at **East China University of Science and Technology (ECUST)** (`kewangchaohong@gmail.com`).
 
-## Original repositories
+Formalized explicit bounds, inverse-path certificates, proof-mining analyses, and reproducible computational audits for the Collatz problem in **Lean 4** and **C++17**.
 
-| Repository | Scope & status | License |
-|---|---|---|
-| [CollatzLab](https://github.com/aaddbda/CollatzLab) | Modular Lean `v4.36.0` library (299 modules, zero `sorry`): Krasikov–Lagarias `k = 12` (`0.85`), Terras/Korec density `1`, Eliahou/Simons–de Weger cycle bounds, and Tao 3-adic Fourier & first-passage infrastructure | Apache-2.0 |
-| [collatz-support-841](https://github.com/aaddbda/collatz-support-841) | Unconditional Lean 4 + Nanoda proof of a uniform `0.841` lower bound on distinct normalized Collatz residues with a common length and exponent sum (`v1.0.0`) | Apache-2.0 |
-| [collatz-explicit-density-e146](https://github.com/aaddbda/collatz-explicit-density-e146) | Explicit Collatz predecessor bounds and inverse paths in Lean 4 — `E146`/`E135` records plus `R130` (`K = 764137`, `L = 425280`) and `Direction2` (`410694`) research prereleases | Apache-2.0 |
-| [collatz-fourier-certificates](https://github.com/aaddbda/collatz-fourier-certificates) | Reproducible finite Fourier benchmarks (`Global18–88`, including `Global74–88` shared-weight split & negative controls, 18-panel ledger, `ShortSpectra`) and standalone `Init`-only Lean 4 algebra/moment modules (`Global74-88/lean`, `FiniteMoments`) | Apache-2.0 |
+## Archived Research Repositories (Zenodo DOI Portfolio)
 
-## Open-source Collatz formalization PRs
+| Repository | Version | Zenodo DOI | Verification Scale & Scope |
+|---|---|---|---|
+| [**collatz-explicit-density-e146**](https://github.com/aaddbda/collatz-explicit-density-e146) | `r130-v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25600854.svg)](https://doi.org/10.5281/zenodo.25600854) | Explicit Collatz predecessor bounds in Lean 4: **R130** prescribed first entries (`K = 764137, L = 425280`) accepted by Lean `4.35.0-rc2` `leanchecker` and **Nanoda**, plus `Direction2-410694`, `E146`, and `E135` |
+| [**collatz-support-841**](https://github.com/aaddbda/collatz-support-841) | `v1.0.1` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25530581.svg)](https://doi.org/10.5281/zenodo.25530581) | Unconditional **Lean 4 + Nanoda** proof of a uniform `0.841` lower bound on distinct normalized Collatz residues with a common length and exponent sum (`2,480,058` integer inequalities) |
+| [**collatz-cprime-explicit-lean**](https://github.com/aaddbda/collatz-cprime-explicit-lean) | `v1.1.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604082.svg)](https://doi.org/10.5281/zenodo.25604082) | Quantitative constructivization of pruned inverse-tree collision bounds (`5` Lean 4.36 modules, `6,298` lines, **`355/355` theorems**, `4` zero-axiom): double de-compactification, single-`sInf` isolation, proof-mining barrier & zero-`sInf` Tao finitary metastability, `~7.88 × 10⁸` C++17 audits |
+| [**collatz-abc-cycles-lean**](https://github.com/aaddbda/collatz-abc-cycles-lean) | `v1.1.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25600861.svg)](https://doi.org/10.5281/zenodo.25600861) | Conditional explicit bounds for generalized `3x + d` cycles via `openai/math` Family 383 interfaces & unconditional 2-adic full-size no-proper-vanishing-subsum theorem (`84` Lean 4.36 theorems; `v1.1.0` DOI [`25602093`](https://doi.org/10.5281/zenodo.25602093)) |
+| [**collatz-fourier-certificates**](https://github.com/aaddbda/collatz-fourier-certificates) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25567717.svg)](https://doi.org/10.5281/zenodo.25567717) | Reproducible finite Fourier benchmarks (**`Global1–100`** ledger, `ShortSpectra`), documented **`Global96` out-of-sample stop-loss archive**, and standalone `Init`-only Lean 4 algebra/moment modules |
+
+## Modular Umbrella Library
+
+- [**CollatzLab**](https://github.com/aaddbda/CollatzLab) — Modular Lean `v4.36.0` library (`299+` modules, zero `sorry`): Krasikov–Lagarias `k = 12` (`0.85`), Terras/Korec density `1`, Eliahou/Simons–de Weger cycle bounds, and Tao 3-adic Fourier & first-passage infrastructure (`Apache-2.0`).
+
+## Open-Source Collatz Formalization PRs
 
 - [AxiomMath/CollatzPositiveDensity#6](https://github.com/AxiomMath/CollatzPositiveDensity/pull/6) — Optimize the explicit density exponent to `146`
 - [anotb/collatz-density-local#1](https://github.com/anotb/collatz-density-local/pull/1) — Lower the intermediate visit threshold to clock level `322071`
@@ -21,9 +28,9 @@ Formalized explicit bounds, inverse-path certificates, and reproducible Fourier 
 - [hadamrd/collatzAI#1](https://github.com/hadamrd/collatzAI/pull/1) — Tighten averaged collision bounds at `θ = 0.504` and `0.505`
 - [GettysburgResearch/collatz#257](https://github.com/GettysburgResearch/collatz/pull/257) — Prove the common 32-cell shift and its five-step minimality in Lean
 
-## Verification standards
+## Verification & Academic Integrity Standards
 
-- No `sorry`, no custom axioms, and no `native_decide` in finalized Lean 4 statements (standard axioms only).
-- Reproducible SHA-256 manifests and independent Python/C++ arithmetic checks alongside Lean exports.
-- Dual-kernel replay (Lean 4 and Nanoda) where archived.
-- Clear separation between unconditional theorems, research prereleases pending full replay, and conditional finite-sample experiments.
+- **Standard Lean 4 axioms only:** Zero `sorry`, zero `native_decide`, zero custom axioms (`[propext, Classical.choice, Quot.sound]` verified by `#print axioms` and CI).
+- **Reproducible artifacts:** SHA-256 manifests paired with independent multi-threaded C++17 / Python verification suites and dual-kernel replay (`leanchecker` / Nanoda) where archived.
+- **Strict scope transparency:** Explicit separation between unconditional theorems, conditional reductions, and negative controls / archived stop-loss results (no overstated forward density claims).
+- **Licensing:** Apache-2.0 for code and formalizations; CC BY 4.0 for companion manuscripts.
