@@ -1,5 +1,7 @@
 # Wangchaohong Ke (`canary-kwch`)
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--2875--719X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2875-719X)
+
 Undergraduate researcher in Chemistry at **East China University of Science and Technology (ECUST)** (`kewangchaohong@gmail.com`).
 
 Formalized explicit bounds, inverse-path certificates, proof-mining analyses, and reproducible computational audits for the Collatz problem in **Lean 4** and **C++17**.
