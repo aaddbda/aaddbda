@@ -20,7 +20,7 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 | **Explicit Conditional Cycle Bounds, Unconditional Valuation Obstructions, and Mod-256 Sieves for Generalized $qx+d$ Maps in Lean 4** | [`hal-05922426v1`](https://hal.science/hal-05922426v1) | *Journal of Number Theory* (Submitted) | [`collatz-abc-cycles-lean`](https://github.com/aaddbda/collatz-abc-cycles-lean) |
 | **The minimum variable Euler–Sombor index of bicyclic and sparse multicyclic graphs** | [`hal-05922443v1`](https://hal.science/hal-05922443v1) | *MATCH Commun. Math. Comput. Chem.* (Submitted) | [`variable-euler-sombor-multicyclic-lean`](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) |
 
-## Research Repositories (12-Repo Portfolio)
+## Archived Research Repositories (12-Repo Zenodo DOI Portfolio)
 
 ### Spectral & Chemical Graph Theory
 
@@ -37,7 +37,7 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 | Repository | Version | Zenodo DOI | Verification Scale & Scope |
 |---|---|---|---|
 | [**erdos64-cycles-bounds-lean**](https://github.com/aaddbda/erdos64-cycles-bounds-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626237.svg)](https://doi.org/10.5281/zenodo.25626237) | Erdős–Gyárfás #64 structural bounds on a smallest counterexample ($n \ge 3h + 11$, $m \le 2n - 11$; cut-vertex $\ge 55$, bridge $\ge 56$), independent order-31 audit, order-41 $\Delta \ge 9$ elimination (`56/75` pairs), order-8 convex octagon recheck (#982), and Lean 4.36 lemmas (`Sharp.lean`, `9/9` decls; lightweight distribution) |
-| [**variable-euler-sombor-multicyclic-lean**](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) | `main` | [![CI](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean/actions/workflows/check.yml/badge.svg)](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean/actions/workflows/check.yml) | Unrestricted minimum variable Euler–Sombor index for all $k \ge 2$, $n \ge \max\{4, 2k-2\}$, and $\lambda \ge -2$ formalized directly on `SimpleGraph` in Lean 4.36.0 (`112/112` decls, standard axioms), answering Eliasi (2027) Sec. 5; plus chemical bicyclic $F(3,q)$ $-142/73$ transition, interval-certified maxima, and `19,694` validated witness constructions |
+| [**variable-euler-sombor-multicyclic-lean**](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25651097.svg)](https://doi.org/10.5281/zenodo.25651097) | Unrestricted minimum variable Euler–Sombor index for all $k \ge 2$, $n \ge \max\{4, 2k-2\}$, and $\lambda \ge -2$ formalized directly on `SimpleGraph` in Lean 4.36.0 (`112/112` decls, standard axioms), answering Eliasi (2027) Sec. 5; plus chemical bicyclic $F(3,q)$ $-142/73$ transition, interval-certified maxima, and `19,694` validated witnesses (`v1.0.0` DOI [`25651098`](https://doi.org/10.5281/zenodo.25651098)) |
 
 
 ### Collatz Problem
