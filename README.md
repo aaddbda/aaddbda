@@ -17,6 +17,7 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 | **Extending the 4-Regular Chemical Graph Wiener-Index Frontier to Orders $n = 43$–$46$ via Strengthened Moore Bounds and Lean 4 Kernel Certificates** | [`hal-05922099v1`](https://hal.science/hal-05922099v1) | *Ars Mathematica Contemporanea* (Submitted) | [`kst-4reg-wiener-frontier-lean`](https://github.com/aaddbda/kst-4reg-wiener-frontier-lean) |
 | **Improved Structural, Cubic-Vertex, and Separator Bounds for the Erdős–Gyárfás Conjecture** | [`hal-05922108v1`](https://hal.science/hal-05922108v1) | *Discrete Mathematics* (Submitted) | [`erdos64-cycles-bounds-lean`](https://github.com/aaddbda/erdos64-cycles-bounds-lean) |
 | **Quantitative Constructivization of Pruned Inverse-Tree Collision Bounds, Proof-Mining Barriers, and Finitary Metastability in Lean 4** | [`hal-05922112v1`](https://hal.science/hal-05922112v1) | *Journal of Symbolic Computation* (Submitted) | [`collatz-cprime-explicit-lean`](https://github.com/aaddbda/collatz-cprime-explicit-lean) |
+| **Explicit Conditional Cycle Bounds, Unconditional Valuation Obstructions, and Mod-256 Sieves for Generalized $qx+d$ Maps in Lean 4** | [`hal-05922426v1`](https://hal.science/hal-05922426v1) | *Journal of Number Theory* (Submitted) | [`collatz-abc-cycles-lean`](https://github.com/aaddbda/collatz-abc-cycles-lean) |
 
 ## Archived Research Repositories (11-Repo Zenodo DOI Portfolio)
 
