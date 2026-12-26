@@ -19,8 +19,9 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 | **Quantitative Constructivization of Pruned Inverse-Tree Collision Bounds, Proof-Mining Barriers, and Finitary Metastability in Lean 4** | [`hal-05922112v1`](https://hal.science/hal-05922112v1) | *Journal of Symbolic Computation* (Submitted) | [`collatz-cprime-explicit-lean`](https://github.com/aaddbda/collatz-cprime-explicit-lean) |
 | **Explicit Conditional Cycle Bounds, Unconditional Valuation Obstructions, and Mod-256 Sieves for Generalized $qx+d$ Maps in Lean 4** | [`hal-05922426v1`](https://hal.science/hal-05922426v1) | *Journal of Number Theory* (Submitted) | [`collatz-abc-cycles-lean`](https://github.com/aaddbda/collatz-abc-cycles-lean) |
 | **The minimum variable Euler–Sombor index of bicyclic and sparse multicyclic graphs** | [`hal-05922443v1`](https://hal.science/hal-05922443v1) | *MATCH Commun. Math. Comput. Chem.* (Submitted) | [`variable-euler-sombor-multicyclic-lean`](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) |
+| **Polyhedral Characterization of Chemical Graphs of Maximum Degree Four and Phase Transitions of the Variable Euler–Sombor Index** | [`hal-05922465v1`](https://hal.science/hal-05922465v1) | *European Journal of Combinatorics* (Submitted) | [`chemical-degree4-polytope-lean`](https://github.com/aaddbda/chemical-degree4-polytope-lean) |
 
-## Archived Research Repositories (12-Repo Zenodo DOI Portfolio)
+## Archived Research Repositories (13-Repo Zenodo DOI Portfolio)
 
 ### Spectral & Chemical Graph Theory
 
@@ -38,6 +39,7 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 |---|---|---|---|
 | [**erdos64-cycles-bounds-lean**](https://github.com/aaddbda/erdos64-cycles-bounds-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626237.svg)](https://doi.org/10.5281/zenodo.25626237) | Erdős–Gyárfás #64 structural bounds on a smallest counterexample ($n \ge 3h + 11$, $m \le 2n - 11$; cut-vertex $\ge 55$, bridge $\ge 56$), independent order-31 audit, order-41 $\Delta \ge 9$ elimination (`56/75` pairs), order-8 convex octagon recheck (#982), and Lean 4.36 lemmas (`Sharp.lean`, `9/9` decls; lightweight distribution) |
 | [**variable-euler-sombor-multicyclic-lean**](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25651097.svg)](https://doi.org/10.5281/zenodo.25651097) | Unrestricted minimum variable Euler–Sombor index for all $k \ge 2$, $n \ge \max\{4, 2k-2\}$, and $\lambda \ge -2$ formalized directly on `SimpleGraph` in Lean 4.36.0 (`112/112` decls, standard axioms), answering Eliasi (2027) Sec. 5; plus chemical bicyclic $F(3,q)$ $-142/73$ transition, interval-certified maxima, and `19,694` validated witnesses (`v1.0.0` DOI [`25651098`](https://doi.org/10.5281/zenodo.25651098)) |
+| [**chemical-degree4-polytope-lean**](https://github.com/aaddbda/chemical-degree4-polytope-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652415.svg)](https://doi.org/10.5281/zenodo.25652415) | Exact polyhedral characterization of connected chemical graphs ($\Delta \le 4$): 7D $P^0$ (`14` facets / `23` vertices) & 8D $P^*$ (`15` facets / `28` vertices), unicyclic $P_{n,1}/n = P^0 \iff 360360 \mid n$, minimal affine modulus $L = 360360$, persistent facet lower bounds (`9`/`14`/`72`), and full resolution of P8 $\mathrm{EU}_\lambda$ questions (global constancy on $[-1,2)$ + 2-core $H_p$ switch at $\lambda_* = -16802/22513$) via Lean 4.36.0 (`22/22` decls, standard axioms), Normaliz `3.10.5`, and `1,425,782` enumerated vectors (`v1.0.0` DOI [`25652416`](https://doi.org/10.5281/zenodo.25652416)) |
 
 
 ### Collatz Problem
