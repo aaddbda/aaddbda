@@ -18,8 +18,9 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 | **Improved Structural, Cubic-Vertex, and Separator Bounds for the Erdős–Gyárfás Conjecture** | [`hal-05922108v1`](https://hal.science/hal-05922108v1) | *Discrete Mathematics* (Submitted) | [`erdos64-cycles-bounds-lean`](https://github.com/aaddbda/erdos64-cycles-bounds-lean) |
 | **Quantitative Constructivization of Pruned Inverse-Tree Collision Bounds, Proof-Mining Barriers, and Finitary Metastability in Lean 4** | [`hal-05922112v1`](https://hal.science/hal-05922112v1) | *Journal of Symbolic Computation* (Submitted) | [`collatz-cprime-explicit-lean`](https://github.com/aaddbda/collatz-cprime-explicit-lean) |
 | **Explicit Conditional Cycle Bounds, Unconditional Valuation Obstructions, and Mod-256 Sieves for Generalized $qx+d$ Maps in Lean 4** | [`hal-05922426v1`](https://hal.science/hal-05922426v1) | *Journal of Number Theory* (Submitted) | [`collatz-abc-cycles-lean`](https://github.com/aaddbda/collatz-abc-cycles-lean) |
+| **The minimum variable Euler–Sombor index of bicyclic and sparse multicyclic graphs** | [`hal-05922443v1`](https://hal.science/hal-05922443v1) | *MATCH Commun. Math. Comput. Chem.* (Submitted) | [`variable-euler-sombor-multicyclic-lean`](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) |
 
-## Archived Research Repositories (11-Repo Zenodo DOI Portfolio)
+## Research Repositories (12-Repo Portfolio)
 
 ### Spectral & Chemical Graph Theory
 
@@ -35,7 +36,8 @@ Formalized counterexamples, explicit bounds, inverse-path certificates, proof-mi
 
 | Repository | Version | Zenodo DOI | Verification Scale & Scope |
 |---|---|---|---|
-| [**erdos64-cycles-bounds-lean**](https://github.com/aaddbda/erdos64-cycles-bounds-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626237.svg)](https://doi.org/10.5281/zenodo.25626237) | Erdős–Gyárfás #64 structural bounds on a smallest counterexample ($n \ge 3h + 11$, $m \le 2n - 11$; cut-vertex $\ge 55$, bridge $\ge 56$), independent order-31 audit, order-41 $\Delta \ge 9$ elimination (`56/75` pairs), order-8 convex octagon recheck (#982), and Lean 4.36 lemmas (`Sharp.lean`, `9/9` decls; lightweight distribution) |
+| [**erdos64-cycles-bounds-lean**](https://github.com/aaddbda/erdos64-cycles-bounds-lean) | `v1.0.0` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626237.svg)](https://doi.org/10.5281/zenodo.25626237) | Erdős–Gyárfás #64 structural bounds on a smallest counterexample ($n \ge 3h + 11$, $m \le 2n - 11$; cut-vertex $\ge 55$, bridge $\ge 56$), independent order-31 audit, order-41 $\Delta \ge 9$ elimination (`56/75` pairs), order-8 convex octagon recheck (#982), and Lean 4.36 lemmas (`Sharp.lean`, `9/9` decls; lightweight distribution) || [**variable-euler-sombor-multicyclic-lean**](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean) | `main` | [![CI](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean/actions/workflows/check.yml/badge.svg)](https://github.com/aaddbda/variable-euler-sombor-multicyclic-lean/actions/workflows/check.yml) | Unrestricted minimum variable Euler–Sombor index for all $k \ge 2$, $n \ge \max\{4, 2k-2\}$, and $\lambda \ge -2$ formalized directly on `SimpleGraph` in Lean 4.36.0 (`112/112` decls, standard axioms), answering Eliasi (2027) Sec. 5; plus chemical bicyclic $F(3,q)$ $-142/73$ transition, interval-certified maxima, and `19,694` validated witness constructions |
+
 
 ### Collatz Problem
 
